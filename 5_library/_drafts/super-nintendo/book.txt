@@ -27,3 +27,7 @@ Comments:
 ----
 
 Uuid: negdwxdxoc2s0pku
+
+----
+
+Debug: * http://books.google.com/books/publisher/content?id=KFxjEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=none&imgtk=AFLRE70kTRWQEBiksVqb3dqV_ofHPSI46t2ElHcxjMML7sf4snygL_150WzlVN3kQq_4S-aklaqrW1HpDlJ2Nf4ZOR1pNrLjL3NvfpePwWQm6Amd-qpvighadiECnyah1XLsudR1crSS&source=gbs_api
