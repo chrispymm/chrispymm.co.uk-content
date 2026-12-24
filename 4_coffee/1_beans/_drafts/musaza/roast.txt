@@ -1,0 +1,36 @@
+Title: Musaza
+
+----
+
+Roaster:
+
+- 
+  uuid: page://XItvAy2nBf7eY0oD
+
+----
+
+Origin: Rwanda
+
+----
+
+Process: Washed
+
+----
+
+Cultivar: Red bourbon
+
+----
+
+Tasting-notes: Citrus, cola, raisin
+
+----
+
+Comments: 
+
+----
+
+Rating: 
+
+----
+
+Uuid: dzwxzxz4ksyyo39n
